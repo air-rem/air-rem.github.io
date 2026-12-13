@@ -4,11 +4,11 @@
 
 # 机场怎么选？2026 科学上网机场评测方法论与避坑指南 · AIRREM 领航
 
-**AIRREM 领航** 不是又一份返佣榜单。我们把 **怎么判断一家机场值不值、怎么避开跑路与虚标、怎么按场景选** 的方法开源出来，帮你在 **39 家科学上网机场**（代理订阅服务）里 **自己做决定**，而不是被广告牵着走。
+**AIRREM 领航** 不是又一份返佣榜单。我们把 **怎么判断一家机场值不值、怎么避开跑路与虚标、怎么按场景选** 的方法开源出来，帮你在 **40 家科学上网机场**（代理订阅服务）里 **自己做决定**，而不是被广告牵着走。
 
 在线站点：**[air-rem.github.io](https://air-rem.github.io/)** ｜ 本仓库：**[air-rem/air-rem.github.io](https://github.com/air-rem/air-rem.github.io)** ｜ 数据更新：2026-07
 
-> 想直接看全部 39 家的逐条评测与对比表？→ **[机场大全](https://air-rem.github.io/airports/)**。本页专讲 **怎么选、怎么避坑**。
+> 想直接看全部 40 家的逐条评测与对比表？→ **[机场大全](https://air-rem.github.io/airports/)**。本页专讲 **怎么选、怎么避坑**。
 
 ---
 
@@ -30,7 +30,7 @@
 
 搜「**机场推荐**」「**哪家机场好**」，你会刷到无数张「TOP 10 榜单」——但它们大多是 **返佣排序**，换个站又是另一套名次。真正能让你少花钱少踩坑的，是 **一套自己能复用的判断标准**：看懂线路真假、带宽虚不虚、晚高峰稳不稳、会不会跑路。
 
-所以本仓库反过来做：**先给判断方法与避坑清单，再给精选与对比**。全部 39 家的逐条数据放在 [机场大全](https://air-rem.github.io/airports/)，本页只留最该先看的东西。
+所以本仓库反过来做：**先给判断方法与避坑清单，再给精选与对比**。全部 40 家的逐条数据放在 [机场大全](https://air-rem.github.io/airports/)，本页只留最该先看的东西。
 
 ---
 
@@ -39,6 +39,7 @@
 对号入座，直接跳到对应的机场评测页：
 
 - **极致性价比，日常刷视频 + 挂 AI + 不限流量敞开用** → [Mitce](https://air-rem.github.io/mitce/)
+- **节点要多、线路要快，还想要港日美原生家宽 IP 和低价区游戏节点** → [ZodAccess](https://air-rem.github.io/zodaccess/)
 - **要低延迟专线、常年稳定不掉线** → [西部数据](https://air-rem.github.io/westdata/)
 - **运营多年可长期用，还想要 Emby 影视库追剧** → [守候](https://air-rem.github.io/shouhou/)
 - **重度追剧党，想要 IEPL 专线 + EMBY 影视库、家庭共享** → [糖果云](https://air-rem.github.io/candycloud/)
@@ -90,18 +91,18 @@
 
 ## 编辑精选 TOP 速览
 
-按上面的方法论筛过、值得优先试的几家（**一句话定位 + 直达评测**）。完整 39 家见 [机场大全](https://air-rem.github.io/airports/)：
+按上面的方法论筛过、值得优先试的几家（**一句话定位 + 直达评测**）。完整 40 家见 [机场大全](https://air-rem.github.io/airports/)：
 
 | 机场 | 线路 | 最适合 | 起步价 | 评测 |
 | --- | --- | --- | --- | --- |
 | **Mitce** | 直连（部分 BGP 中转） | 性价比 / 新手主推 | ¥4 / 月 100G | [详情](https://air-rem.github.io/mitce/) |
+| **ZodAccess** | BGP 专线 + 台湾 IEPL / 新加坡 IPLC + 原生家宽（三级分组） | 海量节点 · 原生家宽 | ¥15 / 月 45G | [详情](https://air-rem.github.io/zodaccess/) |
 | **西部数据 WestData** | IEPL/IPLC 全专线 | 稳定专线党 | ¥17 / 200G | [详情](https://air-rem.github.io/westdata/) |
 | **守候 Shouhou** | 公网中转 + IPLC 专线 | 稳健老用户 / Emby 影音 | ¥15 / 月 | [详情](https://air-rem.github.io/shouhou/) |
 | **糖果云 CandyCloud** | IEPL 专线 | 影视追剧旗舰 | ¥18 / 月 100G | [详情](https://air-rem.github.io/candycloud/) |
 | **红杏云 HongXing** | IEPL 专线 | 流媒体 / 大流量性价比 | ¥20 / 月 200G | [详情](https://air-rem.github.io/hongxing/) |
 | **自由猫 FreeCat** | MPTCP 多路径中转 | 日常主力 | ¥6 / 月 | [详情](https://air-rem.github.io/freecat/) |
 | **淘气兔 TaoQiTu** | 中转 + IEPL 专线 | 联通移动用户 | ¥7.8 / 月 | [详情](https://air-rem.github.io/taoqitu/) |
-| **渔云 YuYun** | IEPL 专线 + 中转 | 长期稳定 / Emby 影音 | ¥9 / 月 | [详情](https://air-rem.github.io/yuyun/) |
 
 > 这里 **只列精选**、不堆全量榜单——把逐条数据留给站点，避免你在 GitHub 上翻长表。完整对比表：**[机场大全](https://air-rem.github.io/airports/)**。
 

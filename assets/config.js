@@ -43,7 +43,8 @@ window.SITE = {
     "tifa": "https://i.rtxk.us/i/muxcy6r",
     "wugui": "https://s.rtxk.us/s/5krgzu4",
     "kuajing": "https://s.rtxk.us/s/4dhmqvu",
-    "m78star": "https://i.rtxk.us/i/n3p4cbs"
+    "m78star": "https://i.rtxk.us/i/n3p4cbs",
+    "zodaccess": "https://s.rtxk.us/s/crfu5qe"
   },
   code: {
     "mitce": "like20",
@@ -84,7 +85,8 @@ window.SITE = {
     "tifa": "",
     "wugui": "",
     "kuajing": "",
-    "m78star": ""
+    "m78star": "",
+    "zodaccess": ""
   }
 };
 
