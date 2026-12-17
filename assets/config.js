@@ -44,7 +44,8 @@ window.SITE = {
     "wugui": "https://s.rtxk.us/s/5krgzu4",
     "kuajing": "https://s.rtxk.us/s/4dhmqvu",
     "m78star": "https://i.rtxk.us/i/n3p4cbs",
-    "zodaccess": "https://s.rtxk.us/s/crfu5qe"
+    "zodaccess": "https://s.rtxk.us/s/crfu5qe",
+    "hkbeup": "https://s.rtxk.us/s/bdh9ykb"
   },
   code: {
     "mitce": "like20",
@@ -86,7 +87,8 @@ window.SITE = {
     "wugui": "",
     "kuajing": "",
     "m78star": "",
-    "zodaccess": ""
+    "zodaccess": "",
+    "hkbeup": ""
   }
 };
 

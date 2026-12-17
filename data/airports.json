@@ -150,6 +150,184 @@
       ]
     },
     {
+      "slug": "hkbeup",
+      "name": "HK-BEUP",
+      "en": "HK-BEUP",
+      "aka": "HK-BEUP® ISP · beupisp",
+      "featured": true,
+      "rank_label": "全线 IEPL·AI",
+      "initial": "H",
+      "accent": [
+        "#2AA3B0",
+        "#F28C38"
+      ],
+      "year": "2021",
+      "type": "全线 IEPL 专线（含 HKT / SoftBank / AT&T / HiNet 双 ISP 原生家宽档）",
+      "type_short": "专线",
+      "protocols": [
+        "VLESS",
+        "Reality"
+      ],
+      "unlock": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Grok",
+        "全平台流媒体",
+        "Emby 影视库"
+      ],
+      "regions": "香港 / 日本 / 台湾 / 美国 / 新加坡 / 韩国 / 英国 / 德国 等 50 个国家和地区（家宽档 13 个）",
+      "billing": "月付 / 季付 / 半年付 / 年付 / 两年付（Mini、影视档仅年付）",
+      "price_from": "¥129",
+      "price_unit": "/ 年 · 每月 100G",
+      "code_key": "hkbeup",
+      "scene": "要全线 IEPL 专线跑 AI 编程与长会话，还想顺带 Emby 追剧、P2P 下片",
+      "best_for": "全线 IEPL · AI 专线",
+      "tagline": "全线 IEPL 专线，连年付 ¥129 的入门档都不缩水：50 个国家和地区线路，另有 HKT / SoftBank / AT&T / HiNet 双 ISP 原生家宽 AI 专线，ChatGPT、Claude、Gemini、Grok 与 Codex、Claude Code 长任务都能跑；自带 Emby 影视库，影视套餐还放开 P2P 下载、30 台设备同时在线",
+      "verdict": "HK-BEUP（官网署名 HK-BEUP® ISP）最硬的一点是「全线 IEPL」：从年付 ¥129（每月 100G）的 Mini 档到 ¥58/月 1000G 的 Max，所有套餐都走 IEPL 专线、配 50 个国家和地区线路，并附 UDP 加速、自有 Emby 影视库和 GPT / Claude / Gemini / Grok 支持；要原生 IP 做 AI 或跨境业务，再上 HKT / SoftBank / AT&T / HiNet 双 ISP 家宽档；重度下片选影视档，少见地支持 P2P 影视下载、30 台设备。适合把 AI 编程、长会话和追剧放在一条专线上的用户。注意它明确「无退款」，部分套餐库存只有个位数到几十份，建议先申请试用或月付验证。",
+      "meta_desc": "HK-BEUP（HK-BEUP® ISP / beupisp）机场评测：全线 IEPL 专线、50 个国家和地区线路，VLESS + Reality 协议，支持 ChatGPT / Claude / Gemini / Grok 与 Codex、Claude Code；另有 HKT / SoftBank / AT&T / HiNet 双 ISP 原生家宽 AI 专线、自有 Emby 影视库与支持 P2P 下载的影视套餐。年付 ¥129/每月 100G 起，月付 Lite ¥25/200G、Plus ¥36/500G、Max ¥58/1000G，年付 9 折。附套餐、线路、优缺点与上手教程。",
+      "keywords": "HK-BEUP,HK-BEUP机场,HKBEUP,BEUP机场,HK-BEUP ISP,beupisp,beupisp.com,HK-BEUP怎么样,HK-BEUP靠谱吗,HK-BEUP官网,HK-BEUP评测,HK-BEUP注册,HK-BEUP套餐,HK-BEUP优惠码,HK-BEUP跑路,全线IEPL机场,IEPL专线机场,AI专线机场,ChatGPT专线,Claude Code机场,Codex机场,Gemini机场,Grok,原生家宽机场,HKT家宽,SoftBank家宽,AT&T家宽,HiNet家宽,双ISP家宽,Emby机场,P2P下载机场,TikTok直播专线,UDP游戏加速,VLESS Reality,机场推荐,机场评测,科学上网,翻墙机场,Clash订阅,Netflix解锁",
+      "sections": [
+        {
+          "h": "HK-BEUP 是什么",
+          "p": [
+            "HK-BEUP（官网署名 HK-BEUP® ISP，域名 beupisp.com，官方频道 t.me/HKBEUPISP）是一家把自己定位为「IEPL 专线与业务网络服务」的机场，服务协议落款自 2021 年 9 月起适用。它的官网除了日常科学上网，还专门为 AI 大模型（ChatGPT / Gemini / Grok、Codex CLI、Claude Code）、TikTok 跨境直播和跨境办公写了选线指南。",
+            "与多数「入门档走中转、贵档才上专线」的机场不同，HK-BEUP 的常规、Mini、影视各档都标注「全球 IEPL 专线传输」，差别主要在流量、速率和设备数；家宽档则改走双 ISP 原生家宽出口。"
+          ]
+        },
+        {
+          "h": "线路：全线 IEPL + 双 ISP 原生家宽",
+          "p": [
+            "常规档（Lite / Plus / Max）、Mini 档和影视档配置 50 个国家和地区，覆盖港澳台、日韩新、东南亚、欧美、中东、拉美与非洲；家宽档（Elite 系列）配置 13 个国家和地区，官方称拥有 HKT、SoftBank、AT&T、HiNet 等顶级 AI 专线。"
+          ],
+          "list": [
+            "全档：全球 IEPL 专线传输、主流原生线路、AES-256 加密、UDP 加速隧道",
+            "常规 / Mini / 影视档：50 个国家和地区，适合日常、AI 与流媒体",
+            "Elite 家宽档：HKT / SoftBank / AT&T / HiNet 双 ISP 原生家宽，适合需要原生 IP 的 AI 与跨境业务；Elite / Elite+ / Elite++ 分别对应共享、独立、企业专线"
+          ],
+          "note": "官网提示：地区数为套餐当前配置，首页地球是全站覆盖示意，标注速率不等于实测速度；具体节点以控制台实时展示为准。"
+        },
+        {
+          "h": "协议与客户端",
+          "p": [
+            "HK-BEUP 使用 VLESS / Reality 协议，Windows、macOS、Android 提供 HK-BEUP 客户端（经蓝奏云分发），登录账号即可选线；iPhone / iPad 使用 App Store 上的第三方 Nextin 客户端，首次添加站点时填写站点识别码「HK-BEUP」。"
+          ],
+          "note": "请只从官网下载页的入口获取客户端，不要安装来源不明或二次打包的安装包。"
+        },
+        {
+          "h": "AI、影视与 P2P",
+          "p": [
+            "全档标注支持 GPT / Claude / Gemini / Grok 等 AI 工具和全平台媒体解锁，并附带 HK-BEUP 自有维护的 Emby 影视资源库（电影、剧集、纪录片、动漫、综艺），订阅后通过官方机器人绑定创建账户即可多端观看。影视档（Media 系列）在此之上额外支持 P2P 影视下载，并给到 1500–2500G/月、30 台设备，这在不少禁止 BT/P2P 的机场里比较少见。"
+          ],
+          "list": [
+            "AI：ChatGPT、Claude、Gemini、Grok；官网提供 Codex CLI、Claude Code 断线排查指南",
+            "影视：全平台媒体解锁 + 自有 Emby 影视库（通过官方机器人创建账户）",
+            "下载：Media / Media+ / Media++ 支持 P2P 影视下载"
+          ]
+        }
+      ],
+      "plans": [
+        [
+          "Mini a",
+          "¥129",
+          "年付特惠 · 每月 100G · 200Mbps · 5 设备 · 全线 IEPL · 50 国线路"
+        ],
+        [
+          "Mini b",
+          "¥159",
+          "年付特惠 · 每月 150G · 300Mbps · 8 设备"
+        ],
+        [
+          "Mini c",
+          "¥199",
+          "年付特惠 · 每月 250G · 500Mbps · 10 设备"
+        ],
+        [
+          "Lite 轻享级",
+          "¥25",
+          "月付 · 每月 200G · 200Mbps · 5 设备 · 年付 ¥270"
+        ],
+        [
+          "Plus 标准级",
+          "¥36",
+          "月付 · 每月 500G · 500Mbps · 10 设备 · 年付 ¥388"
+        ],
+        [
+          "Max 旗舰级",
+          "¥58",
+          "月付 · 每月 1000G · 1000Mbps · 20 设备 · 年付 ¥626"
+        ],
+        [
+          "Elite 家宽",
+          "¥78",
+          "月付 · 双 ISP 原生家宽（共享专线）· 每月 500G · 500Mbps · 10 设备 · 年付 ¥936"
+        ],
+        [
+          "Elite+ 家宽",
+          "¥138",
+          "月付 · 双 ISP 原生家宽（独立专线）· 每月 1000G · 1000Mbps · 15 设备"
+        ],
+        [
+          "Elite++ 家宽",
+          "¥228",
+          "月付 · 双 ISP 原生家宽（企业专线）· 每月 2000G · 2000Mbps · 20 设备"
+        ],
+        [
+          "Media 影视",
+          "¥588",
+          "年付 · 每月 1500G · 1500Mbps · 30 设备 · 支持 P2P 影视下载"
+        ],
+        [
+          "Media+ 影视",
+          "¥788",
+          "年付 · 每月 2000G · 1500Mbps · 30 设备 · 支持 P2P 影视下载"
+        ],
+        [
+          "Media++ 影视",
+          "¥988",
+          "年付 · 每月 2500G · 2000Mbps · 30 设备 · 支持 P2P 影视下载"
+        ]
+      ],
+      "plan_note": "官网以人民币计价。全部套餐按订单日每月重置流量，当月未用完不累计到下月；常规档年付约 9 折（Lite ¥270 / Plus ¥388 / Max ¥626），另有季付、半年付、两年付；Mini 与影视档仅年付；常规 / Mini / 影视档配置 50 个国家和地区，家宽档 13 个；各档有库存限制。官方明确不支持退款，建议新用户先通过站内客服申请试用或月付验证。价格以官网实时为准。",
+      "pros": [
+        "全线 IEPL 专线：从年付 ¥129 的 Mini 到 Max、影视档都走 IEPL，入门档不缩水，50 个国家和地区线路",
+        "AI 友好：标注支持 GPT / Claude / Gemini / Grok，官网还有 Codex CLI、Claude Code 长任务排查指南；家宽档有 HKT / SoftBank / AT&T / HiNet 双 ISP 原生 IP",
+        "自有 Emby 影视库，影视档支持 P2P 影视下载，最多 30 台设备同时在线",
+        "设备给得大方（5–30 台）、全档带 UDP 加速隧道，游戏与多设备家庭都够用",
+        "计费灵活：月付 ¥25 起，年付 9 折，另有季付、半年付、两年付"
+      ],
+      "cons": [
+        "官方明确无退款，买错只能自己担，务必先试用或月付验证",
+        "家宽档价格明显更高（¥78–228/月），且只覆盖 13 个国家和地区",
+        "部分套餐库存少（如 Plus、Elite 系列仅个位数到十几份），想要的档位可能售罄",
+        "iOS 需用第三方 Nextin 客户端；公开第三方评测较少，机场行业有跑路风险，建议先小额验证、别一上来就买两年付"
+      ],
+      "fit": [
+        "想让 AI 编程（Codex / Claude Code）、长会话和日常上网都走 IEPL 专线的用户",
+        "需要 HKT / SoftBank / AT&T / HiNet 原生家宽 IP 做 AI 或跨境业务的用户",
+        "追剧还想 P2P 下片、全家多设备一起用的影视重度用户"
+      ],
+      "unfit": [
+        "只想花最少钱、能接受中转线路的轻度用户",
+        "必须能退款、不愿先试用验证的用户"
+      ],
+      "faq": [
+        {
+          "q": "HK-BEUP 真的是全线 IEPL 专线吗？",
+          "a": "官网套餐页为常规（Lite / Plus / Max）、Mini、家宽（Elite）和影视（Media）各档都标注了「全球 IEPL 专线传输」，差别在流量、速率、设备数和出口类型；家宽档改走 HKT / SoftBank / AT&T / HiNet 双 ISP 原生家宽。官网也提醒标注速率不等于实测速度，建议在自己常用时段实际测试。"
+        },
+        {
+          "q": "常规档、家宽档、影视档怎么选？",
+          "a": "日常上网 + AI + 追剧选常规档或年付 Mini（¥129 起，最省）；需要原生家宽 IP 做 AI、电商或直播，选 Elite 家宽档（注意只有 13 个地区，且不是更快的一档）；大量看片、想 P2P 下载、设备多，选 Media 影视档（每月 1500G 起、30 台设备）。"
+        },
+        {
+          "q": "HK-BEUP 能退款吗？怎么试用？Emby 怎么开通？",
+          "a": "服务协议写明「本站无退款机制，新注册用户请先试用」，官网说明符合资格时可通过站内客服申请试用，建议先试用或月付再续费。Emby 影视库需要先确认订阅有效，再通过官方 Emby 机器人绑定订阅并创建账户，用兼容 Emby 的客户端登录观看。"
+        }
+      ],
+      "emby": true
+    },
+    {
       "slug": "zodaccess",
       "name": "ZodAccess",
       "en": "ZodAccess",
