@@ -52,6 +52,7 @@
 - **既要 AI 工具（ChatGPT/Claude/Gemini）稳定不报错，又想要一档能上专线入口、稳定办公的机场** → [边界云加速器](https://air-rem.github.io/lvpn/)
 - **港剧日漫欧美剧全都追，想要一家解锁平台最全的机场** → [Tapcloud](https://air-rem.github.io/tapcloud/)
 - **多设备/全家一起连，想要不限速又便宜的口粮机场** → [Tifa](https://air-rem.github.io/tifa/)
+- **手机、电脑、平板、电视都要挂，又不想为设备数和速率加钱的个人或家庭** → [飞鸟云](https://air-rem.github.io/flyingbird/)
 - **冲海外专线速度、个人到团队多设备** → [快雷GO](https://air-rem.github.io/kuailei/)
 - **追剧 + 解锁，还想要 Emby** → [好鸭](https://air-rem.github.io/niceduck/)
 - **Netflix/Disney+/HBO 等全解锁重度用户** → [流量光](https://air-rem.github.io/llguang/)
