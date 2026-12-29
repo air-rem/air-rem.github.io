@@ -46,7 +46,8 @@ window.SITE = {
     "m78star": "https://i.rtxk.us/i/n3p4cbs",
     "zodaccess": "https://s.rtxk.us/s/crfu5qe",
     "hkbeup": "https://s.rtxk.us/s/bdh9ykb",
-    "longmao": "https://i.rtxk.us/i/edm8t5q"
+    "longmao": "https://i.rtxk.us/i/edm8t5q",
+    "flyingbird": "https://s.rtxk.us/s/ndj2hy7"
   },
   code: {
     "mitce": "like20",
@@ -90,7 +91,8 @@ window.SITE = {
     "m78star": "",
     "zodaccess": "",
     "hkbeup": "",
-    "longmao": ""
+    "longmao": "",
+    "flyingbird": ""
   }
 };
 
