@@ -203,6 +203,41 @@ def client_hint(a):
             'Clash 系 / Shadowrocket 等常见客户端都可导入，粘贴订阅即可。</div>')
 
 # ----------------------------------------------------------------------------- shared chrome
+# ----------------------------------------------------------------------------- Claude Pro 独享托管推广位
+# 首页用完整面板，详情页 / 机场大全 / 404 用横条。价格和链接只改这里，以花渡专题页为准。
+HOSTING_URL = BLOG + "/shop/claude-pro-hosting.html"
+HOSTING_PRICE = "¥459"
+
+def hosting_panel_html():
+    return (
+        '<section class="section wrap" id="claude-hosting" aria-labelledby="ch-title"><div class="ch-panel">'
+        '<div class="ch-copy"><h2 id="ch-title">线路有了，<span>Claude 账号也不用自己养</span></h2>'
+        '<p class="ch-lead">Claude Pro 独享托管：账号、登录和网络由平台维护，你拿到密钥，填两行配置就能用 Claude Code。</p>'
+        '<ul class="ch-facts">'
+        '<li><b>一人一号</b>30 天内只归你用，不和别人抢额度</li>'
+        '<li><b>环境独立</b>单独的运行环境，固定一条美国住宅 IP</li>'
+        '<li><b>用量看得见</b>控制台实时显示 5 小时和 7 天额度</li></ul>'
+        '<div class="ch-buy"><span class="ch-price"><b>%s</b> 起，30 天</span>'
+        '<a class="btn btn-primary btn-lg" href="%s" target="_blank" rel="noopener sponsored">查看价格与预约</a></div></div>'
+        '<figure class="ch-term"><pre tabindex="0" aria-label="Claude Code 接入配置示例"><code>'
+        '<span class="ch-cm"># 收到密钥后，填这两行</span>\n'
+        '<span class="ch-hl">export ANTHROPIC_BASE_URL=<wbr><i>https://你的专属端点</i></span>'
+        '<span class="ch-hl">export ANTHROPIC_AUTH_TOKEN=<wbr><i>cr_你的密钥</i></span>\n'
+        '<span class="ch-cm"># 然后照常启动</span>\n'
+        'claude<span class="ch-cur" aria-hidden="true"></span></code></pre></figure>'
+        '<p class="ch-note"><span class="ch-ad">推广</span>第三方租用服务，不是 Anthropic 官方产品，账号有被平台限制的风险。'
+        '多数时候需要预约，约 1–3 天备好。</p>'
+        '</div></section>' % (HOSTING_PRICE, HOSTING_URL))
+
+def hosting_strip_html():
+    return (
+        '<aside class="ch-strip" aria-label="Claude Pro 独享托管推广">'
+        '<div class="ch-strip-txt"><b>用 Claude Code 写代码？账号可以交给平台养</b>'
+        '<span>Claude Pro 独享托管，一人一号，拿到密钥填两行配置就能用。%s 起，30 天。</span>'
+        '<small><span class="ch-ad">推广</span>第三方租用服务，非 Anthropic 官方，账号有被限制的风险</small></div>'
+        '<a class="btn btn-primary" href="%s" target="_blank" rel="noopener sponsored">查看价格与预约</a>'
+        '</aside>' % (HOSTING_PRICE, HOSTING_URL))
+
 def nav_html():
     return (
 '<header class="nav"><nav class="wrap nav-in" aria-label="主导航">'
@@ -389,7 +424,7 @@ def render_detail(a):
         % (" open" if i == 0 else "", esc(q["q"]), esc(q["a"])) for i, q in enumerate(faq_items)
     ) + '</div>'
 
-    prose = "\n".join(body) + plans_html + pc_html + fit_html + howto_html + faq_html
+    prose = "\n".join(body) + plans_html + pc_html + fit_html + howto_html + hosting_strip_html() + faq_html
     toc_html = '<aside class="toc"><div class="lb">本页目录</div>' + "".join(toc) + '</aside>'
 
     # jsonld
@@ -480,6 +515,7 @@ def render_hub():
             % (emblem(a, 52), esc(a["name"]), esc(a["en"]), esc(a["type"]),
                esc(a["tagline"]), chips(a["unlock"], "on"),
                esc(a["price_from"]), esc(a["price_unit"]), a["slug"]))
+    cards.insert(6, hosting_strip_html())  # 第 6 张卡之后，横跨整行
     jsonld = {"@context": "https://schema.org", "@graph": [
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "首页", "item": B + "/"},
@@ -1078,12 +1114,14 @@ def main():
     idx = inject(idx, "COUNT", str(len(AIRPORTS)))
     idx = inject(idx, "AIPROMO", ai_promo_html())
     idx = inject(idx, "HDPROMO", hd_home_html())
+    idx = inject(idx, "HOSTING", hosting_panel_html())
     open(idx_path, "w", encoding="utf-8").write(idx)
     print("  ✓ index.html (injected)")
     # 404 页也注入同一引流专区，保持「全站每页都挂」
     p404 = os.path.join(BASE, "404.html")
     t404 = open(p404, encoding="utf-8").read()
     t404 = inject(t404, "AIPROMO", ai_promo_html())
+    t404 = inject(t404, "HOSTING", '<div class="wrap">%s</div>' % hosting_strip_html())
     open(p404, "w", encoding="utf-8").write(t404)
     print("  ✓ 404.html (injected)")
     print("Done.")

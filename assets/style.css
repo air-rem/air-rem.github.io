@@ -609,3 +609,42 @@ table.cmp td.mono{font-family:var(--font-mono);color:var(--ink-2)}
     max-height:82vh;border-radius:22px 22px 0 0;transform:translateY(100%)}
   .hd-dock.is-open .hd-dock-panel{transform:translateY(0)}
 }
+
+/* ===== Claude Pro 独享托管推广位：首页面板 .ch-panel / 其余页面横条 .ch-strip =====
+   Claude 色系：象牙白底 + 陶土橙 + 暖黑，在全站深蓝底上单独成一套。局部重设变量，不影响其他组件。 */
+.ch-panel,.ch-strip{--ch-clay:#D97757;--ch-clay-d:#B95735;--ink:#1F1E1D;--ink-2:#4A4843;--ch-mut:#6B6860;--brd:#DAD6C8;--brd-2:#CFCABA;
+  color:var(--ink);background:#F0EEE6}
+.ch-panel .btn,.ch-strip .btn{background:var(--ch-clay-d);color:#fff;box-shadow:none}
+.ch-panel .btn:hover,.ch-strip .btn:hover{background:#A34A2B;box-shadow:none}
+.ch-panel .btn:focus-visible,.ch-strip .btn:focus-visible{outline-color:var(--ink)}
+.ch-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);column-gap:clamp(28px,4vw,56px);
+  align-items:center;padding:clamp(24px,4vw,48px);border-top:5px solid var(--ch-clay);border-radius:var(--radius-l)}
+.ch-panel h2{font-size:clamp(25px,3.2vw,36px);line-height:1.25;text-wrap:balance}
+.ch-panel h2 span{display:inline-block}
+.ch-lead{margin-top:14px;color:var(--ink-2);font-size:16px}
+.ch-facts{margin-top:22px;display:grid;gap:10px;color:var(--ink-2);font-size:15px}
+.ch-facts li{display:grid;grid-template-columns:6em 1fr;gap:12px}
+.ch-facts b{color:var(--ink);font-weight:600}
+.ch-buy{display:flex;align-items:center;flex-wrap:wrap;gap:16px 24px;margin-top:28px}
+.ch-price{color:var(--ink-2);font-size:15px}
+.ch-price b{font-family:var(--font-display);font-size:30px;font-weight:700;color:var(--ink);margin-right:2px}
+.ch-term{margin:0;min-width:0}
+.ch-term pre{margin:0;padding:26px 0;overflow-x:auto;border-radius:var(--radius-s);background:#1F1E1D;
+  font-family:var(--font-mono);font-size:14px;line-height:2;color:#F0EEE6}
+.ch-term code{display:block;width:max-content;min-width:100%;padding:0 24px;font:inherit}
+.ch-cm{color:#A8A498}
+.ch-hl{display:block;margin:0 -24px;padding:0 24px 0 21px;border-left:3px solid var(--ch-clay);background:rgba(217,119,87,.18)}
+.ch-hl i{font-style:normal;color:#F0A488}
+.ch-cur{display:inline-block;width:.6em;height:1.15em;margin-left:.5em;vertical-align:-.2em;background:var(--ch-clay)}
+.ch-note{grid-column:1/-1;margin-top:28px;padding-top:18px;border-top:1px solid var(--brd);color:var(--ch-mut);font-size:13px}
+.ch-ad{display:inline-block;margin-right:8px;padding:0 6px;border:1px solid var(--brd-2);border-radius:5px;font-size:12px;line-height:1.6;color:var(--ink-2)}
+.ch-strip{display:flex;align-items:center;justify-content:space-between;gap:18px 28px;grid-column:1/-1;
+  padding:22px 24px;border-left:6px solid var(--ch-clay);border-radius:var(--radius-s)}
+.prose .ch-strip{margin:44px 0 0}
+.ch-strip-txt{display:grid;gap:6px;min-width:0;color:var(--ink-2);font-size:15px;line-height:1.6}
+.ch-strip-txt b{color:var(--ink);font-family:var(--font-display);font-size:18px;font-weight:600;line-height:1.4}
+.ch-strip-txt small{color:var(--ch-mut);font-size:13px}
+.ch-strip .btn{flex:none}
+@media (max-width:860px){.ch-panel{grid-template-columns:minmax(0,1fr)}.ch-term{margin-top:28px}}
+@media (max-width:620px){.ch-strip{flex-direction:column;align-items:stretch}.ch-strip .btn,.ch-buy .btn{justify-content:center}
+  .ch-buy .btn{width:100%}.ch-term pre{font-size:12.5px;white-space:pre-wrap}.ch-term code{width:auto}}
